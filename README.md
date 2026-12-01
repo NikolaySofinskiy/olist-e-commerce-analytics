@@ -2,7 +2,7 @@
 
 Аналитика маркетплейса Olist: GMV, AOV, Retention, жизненный цикл заказа, сегментация селлеров по Парето и концентрация по штатам.
 
-**Стек:** PostgreSQL, Apache Superset.
+## **Стек:** PostgreSQL, Apache Superset.
 
 ## Данные
 
